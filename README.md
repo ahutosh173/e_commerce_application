@@ -1,4 +1,4 @@
-# FastAPI Ecommerce Backend
+# FastAPI E-commerce Backend
 
 This project is a web-based e-commerce platform that allows users to browse and purchase products, and provides administrators with tools for managing products, sales, and inventory. The platform is built using the FastAPI web framework and a MySQL database, and includes features such as user authentication, product categorization, and sales data analysis. The project aims to provide a scalable and maintainable solution for online retail businesses.
 
